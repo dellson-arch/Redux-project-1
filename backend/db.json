@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": "aD7v7NZKWByZMKHYA5a5b",
+      "username": "aarti",
+      "email": "aarti@gmail.com",
+      "password": "12345",
+      "isAdmin": true,
+      "cart": [
+        {
+          "product": {
+            "id": "1nonzefkheBU4SKzUvfJU",
+            "image": "https://i.pinimg.com/originals/51/8e/60/518e60502281f0458743dfeb0a33a97c.jpg",
+            "title": "hum burger ",
+            "price": "22",
+            "description": "happy",
+            "category": "women"
+          },
+          "quantity": 2
+        },
+        {
+          "product": {
+            "id": "1",
+            "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+            "price": "109",
+            "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+            "category": "men's clothing",
+            "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg"
+          },
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "LUfB1GhSii3Rk4ZwTdwbE",
+      "username": "kalki",
+      "email": "kalki@vishnu.com",
+      "password": "2345",
+      "isAdmin": false,
+      "cart": []
+    },
+    {
+      "id": "cY18F31Lw_VtVOpRjGeDR",
+      "username": "nayan",
+      "email": "nayan@example.com",
+      "password": "12345",
+      "isAdmin": false,
+      "cart": []
+    },
+    {
+      "id": "uXZQ-Ojn5yaH07nkPckfb",
+      "username": "aarti",
+      "email": "aarti@gmail.com",
+      "password": "12345",
+      "isAdmin": false,
+      "cart": []
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+      "price": "109",
+      "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg"
+    },
+    {
+      "id": "1nonzefkheBU4SKzUvfJU",
+      "image": "https://i.pinimg.com/originals/51/8e/60/518e60502281f0458743dfeb0a33a97c.jpg",
+      "title": "hum burger ",
+      "price": "22",
+      "description": "happy",
+      "category": "women"
+    }
+  ],
+  "carts": []
+}
